@@ -1,9 +1,9 @@
 {
-  "version": "0.1.1",
-  "notes": "Update notices, Splashaudio and Ko-fi links, and a new look.",
+  "version": "0.1.2",
+  "notes": "Appearance setting (System, Light or Dark).",
   "download": {
-    "mac": "https://github.com/Splashaudio/LX_Monitor-BETA-releases/releases/download/v0.1.1/LX.Monitor-0.1.1-arm64-mac.zip",
-    "windows": "https://github.com/Splashaudio/LX_Monitor-BETA-releases/releases/download/v0.1.1/LX.Monitor.Setup.0.1.1.exe"
+    "mac": "https://github.com/Splashaudio/LX_Monitor-BETA-releases/releases/download/v0.1.2/LX.Monitor-0.1.2-arm64-mac.zip",
+    "windows": "https://github.com/Splashaudio/LX_Monitor-BETA-releases/releases/download/v0.1.2/LX.Monitor.Setup.0.1.2.exe"
   },
   "page": "https://github.com/Splashaudio/LX_Monitor-BETA-releases/releases/latest"
 }
